@@ -39,7 +39,7 @@ class Pulkstenis(tk.Tk):
         right_pane.add(self.time_display)
 
         self.update_timezone_list()
-        self.update_datetime_display()
+        self.datetime_loop()
         self.mainloop()
 
     def on_search(self, *args):
@@ -54,6 +54,7 @@ class Pulkstenis(tk.Tk):
             return
         value = w.get(index)
         self.timezone = zoneinfo.ZoneInfo(value)
+        self.update_datetime_display()
 
     def update_timezone_list(self, filter = ""):
         timezones = list(zoneinfo.available_timezones())
@@ -64,6 +65,10 @@ class Pulkstenis(tk.Tk):
                 continue
             self.tz_listbox.insert(tk.END, tz)
 
+    def datetime_loop(self):
+        self.time_display.after(100, self.datetime_loop)
+        self.update_datetime_display()
+
     def update_datetime_display(self):
         now = datetime.now(tz=self.timezone)
 
@@ -72,8 +77,6 @@ class Pulkstenis(tk.Tk):
 
         self.date_display.config(text=date_string)
         self.time_display.config(text=time_string)
-
-        self.time_display.after(100, self.update_datetime_display)
 
 if __name__ == "__main__":
     Pulkstenis()
