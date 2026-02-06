@@ -2,7 +2,7 @@
 
 ## Problēma
 
-Ceļojot vai strādajot ar cilvēkiem, kuri atrodas citās laika joslās, nereti nepieciešams zināt pulksteņa laiku citā reģionā.
+Ceļojot vai strādājot ar cilvēkiem, kuri atrodas citās laika joslās, nereti nepieciešams zināt pulksteņa laiku citā reģionā.
 
 Tīmeklī nav grūti atrast rīkus, kas arī parādītu pulksteņa laikus katrā reģionā, tomēr, šiem rīkiem ir neatņemama problēma - nepieciešams interneta savienojums.
 Pašreiz, lielai daļai lidmašīnu vēl nav interneta pieslēguma vai tas ir dārgs un ierobežots, un braucot ar mašīnu ārpus pilsētām var viegli nonākt vietās bez laba savienojuma.
