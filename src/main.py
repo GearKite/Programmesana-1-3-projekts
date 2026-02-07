@@ -61,7 +61,7 @@ class Pulkstenis(tk.Tk):
         timezones.sort()
         self.tz_listbox.delete(0, len(timezones))
         for tz in timezones:
-            if filter.lower() not in tz.lower():
+            if filter.lower() not in tz.lower().replace("_"," "):
                 continue
             self.tz_listbox.insert(tk.END, tz)
 
